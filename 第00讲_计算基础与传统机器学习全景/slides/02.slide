@@ -1,0 +1,14 @@
+<Slide notes={`我们刚才看到 CPU 的简化工作过程。GPU 最初主要服务图形处理，现在也能做通用并行计算。训练神经网络时，许多张量元素要执行相似运算，GPU 能让大量计算同时推进。但数据从主存传到显存、启动计算任务都要付出代价；小数据或分支很多的程序，用 CPU 反而可能更方便，甚至更快。选择设备应看任务规模、实现方式与实际测量，不只看硬件名称。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 计算基础</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>GPU：为什么适合大量相似运算？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', gap: 42, alignItems: 'center' }}>
+    <Box style={{ width: 510, gap: 22 }}>
+      <Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>CPU / 灵活调度</Text><Text style={{ fontSize: 21, color: '#41566B' }}>小规模任务、复杂控制流与日常程序。</Text>
+      <Box style={{ height: 80, background: '#E9F3F8', borderRadius: 8, flexDirection: 'row', justifyContent: 'space-around', alignItems: 'center' }}><Text style={{ fontSize: 27, color: '#153F68' }}>任务 A</Text><Text style={{ fontSize: 27, color: '#153F68' }}>任务 B</Text></Box>
+    </Box>
+    <Box style={{ width: 608, gap: 22 }}>
+      <Text style={{ fontSize: 28, color: '#128C9E', fontWeight: 'bold' }}>GPU / 大规模并行</Text><Text style={{ fontSize: 21, color: '#41566B' }}>矩阵与张量中大量相似的计算。</Text>
+      <Box style={{ flexDirection: 'row', gap: 12 }}><Box style={{ width: 140, height: 80, background: '#CBEAF0', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 22, color: '#153F68' }}>计算 1</Text></Box><Box style={{ width: 140, height: 80, background: '#CBEAF0', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 22, color: '#153F68' }}>计算 2</Text></Box><Box style={{ width: 140, height: 80, background: '#CBEAF0', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 22, color: '#153F68' }}>计算 3</Text></Box></Box>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>注意：传输、启动与同步也要时间；GPU 不保证总更快。</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>02 / 14</Text></Box>
+</Slide>

@@ -1,0 +1,13 @@
+<Slide notes={`我们可以把决策树理解成一连串可读的问题。用学习时长和出勤这样的特征，每次挑一个条件把样本分到左右分支，直到叶子给出预测。这里画的只是两层规则示意，不是针对真实学生数据学到的结论。树太浅时可能漏掉模式；不断加深时又可能记住训练样本中的偶然噪声。我们用验证集选择树的深度或限制叶子大小，测试集只做最终检验，别用训练成绩决定树越深越好。`} style={{ width: 1280, height: 720, padding: 60, background: '#153F68', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#9CDEDF', fontWeight: 'bold' }}>AI COURSE · 00 / 监督学习</Text><Text style={{ fontSize: 38, color: '#FFFFFF', fontWeight: 'bold' }}>决策树：多问几句就一定更准？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+    <Box style={{ width: 790, height: 386, gap: 18, alignItems: 'center', justifyContent: 'center' }}>
+      <Box style={{ width: 452, height: 78, background: '#FFFFFF', borderRadius: 10, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>学习时长达到阈值？</Text></Box>
+      <Box style={{ flexDirection: 'row', gap: 70, alignItems: 'center' }}><Text style={{ fontSize: 23, color: '#9CDEDF' }}>否 ↙</Text><Text style={{ fontSize: 23, color: '#9CDEDF' }}>↘ 是</Text></Box>
+      <Box style={{ flexDirection: 'row', gap: 60 }}><Box style={{ width: 330, height: 84, background: '#CBEAF0', borderRadius: 10, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#153F68' }}>出勤达到阈值？</Text></Box><Box style={{ width: 330, height: 84, background: '#CBEAF0', borderRadius: 10, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 24, color: '#153F68' }}>作业次数达到阈值？</Text></Box></Box>
+      <Box style={{ flexDirection: 'row', gap: 60 }}><Box style={{ width: 330, height: 64, background: '#128C9E', borderRadius: 10, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 21, color: '#FFFFFF' }}>分支继续 → 叶子预测</Text></Box><Box style={{ width: 330, height: 64, background: '#128C9E', borderRadius: 10, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 21, color: '#FFFFFF' }}>分支继续 → 叶子预测</Text></Box></Box>
+    </Box>
+    <Box style={{ width: 322, gap: 28 }}><Text style={{ fontSize: 32, color: '#FFFFFF', fontWeight: 'bold' }}>深度是取舍</Text><Text style={{ fontSize: 21, color: '#D9EAF0', lineHeight: 1.5 }}>太浅：规则不够。<br />太深：易记住噪声。</Text><Text style={{ fontSize: 20, color: '#9CDEDF' }}>用验证集选深度，而不是看训练集是否满分。</Text></Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#D9EAF0' }}>条件与阈值都是示意，不代表真实训练结果。</Text><Text style={{ fontSize: 15, color: '#D9EAF0' }}>07 / 14</Text></Box>
+</Slide>

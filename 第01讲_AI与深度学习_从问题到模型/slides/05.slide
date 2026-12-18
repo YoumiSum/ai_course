@@ -1,0 +1,16 @@
+<Slide notes={`一个模型在训练样本上成绩很好，并不能说明它对新数据也可靠。训练集用于拟合参数，验证集帮助我们选择模型和超参数，测试集尽量留到最后做一次独立评估。划分必须考虑真实使用方式：同一个人的重复记录不要同时散落在训练和测试中，时间预测也要避免用未来信息预测过去。归一化、缺失值填补等变换的统计量只能从训练集学到，再应用于验证和测试。第零零讲的现有课件没有独立的数据划分页，我们在这里补上这条实验纪律。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 01 / 泛化与评估</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>先分数据，才有可信成绩</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 42 }}>
+    <Box style={{ width: 670, height: 372, gap: 20, justifyContent: 'center' }}>
+      <Box style={{ height: 95, background: '#153F68', borderRadius: 10, padding: 19, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}><Text style={{ fontSize: 25, color: '#FFFFFF', fontWeight: 'bold' }}>训练集</Text><Text style={{ fontSize: 19, color: '#FFFFFF' }}>学习参数 / 拟合预处理</Text></Box>
+      <Box style={{ height: 95, background: '#E9F3F8', borderRadius: 10, padding: 19, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}><Text style={{ fontSize: 25, color: '#153F68', fontWeight: 'bold' }}>验证集</Text><Text style={{ fontSize: 19, color: '#41566B' }}>比较方案 / 调超参数</Text></Box>
+      <Box style={{ height: 95, background: '#FFFFFF', borderRadius: 10, padding: 19, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}><Text style={{ fontSize: 25, color: '#153F68', fontWeight: 'bold' }}>测试集</Text><Text style={{ fontSize: 19, color: '#41566B' }}>最后独立评估</Text></Box>
+    </Box>
+    <Box style={{ width: 448, gap: 22 }}>
+      <Text style={{ fontSize: 26, color: '#D57B3F', fontWeight: 'bold' }}>警惕数据泄漏</Text>
+      <Text style={{ fontSize: 21, color: '#41566B', lineHeight: 1.5 }}>先在所有样本上算标准化均值，再切分？测试信息已经被提前看见。</Text>
+      <Text style={{ fontSize: 18, color: '#128C9E', lineHeight: 1.5 }}>按任务决定随机、分组或时间划分；没有万能固定比例。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>验证数据不能参与参数训练</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>05 / 10</Text></Box>
+</Slide>

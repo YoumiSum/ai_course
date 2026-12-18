@@ -1,0 +1,21 @@
+<Slide notes={`我们常把人工智能、机器学习、深度学习三个词混在一起。可以先把人工智能看成更宽的问题领域：让系统在某些任务上表现出感知、推理或行动能力。机器学习强调从数据或经验中改善任务表现；深度学习主要使用多层神经网络学习表示，是机器学习的一部分。这三个集合不是三套互斥课程，也不是所有人工智能系统都必须由神经网络实现。我们的课程主线会深入深度学习，但不会声称覆盖全部人工智能研究方向。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 01 / 概念边界</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>AI、机器学习、深度学习是怎样包含的？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 40 }}>
+    <Box style={{ width: 672, height: 368, background: '#E9F3F8', borderRadius: 14, padding: 26, gap: 22 }}>
+      <Text style={{ fontSize: 24, color: '#153F68', fontWeight: 'bold' }}>人工智能 AI · 更广的问题领域</Text>
+      <Box style={{ width: 552, height: 251, background: '#FFFFFF', borderRadius: 12, padding: 20, gap: 16 }}>
+        <Text style={{ fontSize: 22, color: '#153F68', fontWeight: 'bold' }}>机器学习 ML · 从数据改进表现</Text>
+        <Box style={{ width: 460, height: 137, background: '#153F68', borderRadius: 10, padding: 20, gap: 10, justifyContent: 'center' }}>
+          <Text style={{ fontSize: 23, color: '#FFFFFF', fontWeight: 'bold' }}>深度学习 DL</Text>
+          <Text style={{ fontSize: 18, color: '#FFFFFF' }}>多层神经网络学习表示</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 448, gap: 21 }}>
+      <Text style={{ fontSize: 25, color: '#153F68', fontWeight: 'bold' }}>这门课的边界</Text>
+      <Text style={{ fontSize: 20, color: '#41566B', lineHeight: 1.5 }}>以深度学习为主线，传统机器学习作比较；后段连接大模型专题。</Text>
+      <Text style={{ fontSize: 18, color: '#D57B3F', lineHeight: 1.5 }}>不等于覆盖搜索、知识表示与规划等全部 AI 方向。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>关键：范围包含，不是能力高低排名</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>02 / 10</Text></Box>
+</Slide>

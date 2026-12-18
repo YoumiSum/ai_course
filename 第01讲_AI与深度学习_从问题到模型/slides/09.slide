@@ -1,0 +1,17 @@
+<Slide notes={`动手部分先把环境确定下来。我们在本机 Python 里导入 sys 和 torch，记录 Python、PyTorch 版本，检查 CUDA 是否可用，并在 CPU 上做一个一加二的张量运算。预期求和是三；CUDA 返回 False 只是说明当前环境没有可用的对应 GPU，不影响本课必做练习。如果 import 失败，应先核对正在使用的 Python 环境，再按课程指定的安装方式处理，不要混用多个环境后凭直觉下结论。提交时只需要版本和四行输出，不上传任何账号或私人路径。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 01 / 动手检查</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>你的 PyTorch 环境能跑通吗？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 40 }}>
+    <Box style={{ width: 690, height: 351, background: '#153F68', borderRadius: 12, padding: 29, gap: 22, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>在 Python 或 Notebook 中运行</Text>
+      <Text style={{ fontFamily: 'Consolas', fontSize: 19, color: '#FFFFFF', lineHeight: 1.48 }}>import sys, torch<br />print(sys.version.split()[0])<br />print(torch.__version__)<br />print(torch.cuda.is_available())<br />x = torch.tensor([1., 2.])<br />print(x.sum().item())</Text>
+    </Box>
+    <Box style={{ width: 430, gap: 23 }}>
+      <Text style={{ fontSize: 24, color: '#153F68', fontWeight: 'bold' }}>交付三项结果</Text>
+      <Text style={{ fontSize: 21, color: '#41566B' }}>① Python 与 PyTorch 版本</Text>
+      <Text style={{ fontSize: 21, color: '#41566B' }}>② 张量求和结果应为 3.0</Text>
+      <Text style={{ fontSize: 21, color: '#41566B' }}>③ CUDA 可用性：True / False</Text>
+      <Text style={{ fontSize: 17, color: '#128C9E', lineHeight: 1.5 }}>没有独立 GPU，返回 False 也能完成必做练习。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>导入失败先核对当前 Python 环境，不盲目更换版本</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>09 / 10</Text></Box>
+</Slide>

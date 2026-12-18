@@ -1,0 +1,12 @@
+<Slide notes={`我们拿同一张学生学习数据表，可以问三种不同的问题：预测期末分数是回归，预测是否通过是分类，找出学习行为相近的群体是聚类。前两种需要事先给定目标列，属于监督学习；聚类没有可直接对照的类别标签，属于无监督学习。分组看起来像“高分组”并不等于真实标签。先说清楚要解决什么任务，再选模型，才能定义正确的评价办法。`} style={{ width: 1280, height: 720, padding: 60, background: '#153F68', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#9CDEDF', fontWeight: 'bold' }}>AI COURSE · 00 / 任务地图</Text><Text style={{ fontSize: 38, color: '#FFFFFF', fontWeight: 'bold' }}>同一张表，可以提出三种问题</Text></Box>
+  <Box style={{ height: 425, gap: 28, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 23, color: '#D9EAF0' }}>输入：学习时长、作业次数、出勤率……</Text>
+    <Box style={{ flexDirection: 'row', gap: 24, alignItems: 'stretch' }}>
+      <Box style={{ width: 440, height: 236, background: '#FFFFFF', borderRadius: 10, padding: 28, gap: 20 }}><Text style={{ fontSize: 32, color: '#153F68', fontWeight: 'bold' }}>回归</Text><Text style={{ fontSize: 23, color: '#41566B' }}>预测：期末分数 82.5</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>有连续数值标签</Text></Box>
+      <Box style={{ width: 340, height: 236, background: '#E9F3F8', borderRadius: 10, padding: 28, gap: 20 }}><Text style={{ fontSize: 32, color: '#153F68', fontWeight: 'bold' }}>分类</Text><Text style={{ fontSize: 23, color: '#41566B' }}>预测：通过 / 未通过</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>有类别标签</Text></Box>
+      <Box style={{ width: 330, height: 236, background: '#CBEAF0', borderRadius: 10, padding: 28, gap: 20 }}><Text style={{ fontSize: 32, color: '#153F68', fontWeight: 'bold' }}>聚类</Text><Text style={{ fontSize: 23, color: '#41566B' }}>寻找：相似群体</Text><Text style={{ fontSize: 18, color: '#153F68' }}>没有预设类别标签</Text></Box>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#D9EAF0' }}>先识别任务，再选择算法与评估指标。</Text><Text style={{ fontSize: 15, color: '#D9EAF0' }}>03 / 14</Text></Box>
+</Slide>

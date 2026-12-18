@@ -1,0 +1,12 @@
+<Slide notes={`刚才的随机森林让树尽量不一样，再把它们的预测汇总。GBDT 走另一条路：先做一个粗预测，下一轮的树去修正当前模型在损失意义下还没处理好的部分，再一轮轮叠加。回归的常见平方误差例子可以直观地说成拟合残差，但分类任务并不总能简单说成直接拟合原始残差。因为树是逐轮接力而不是互相独立地投票，我们还要用验证集控制树的数量、深度和学习率，防止越加越过拟合。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 集成学习</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>GBDT：下一棵树在修正什么？</Text></Box>
+  <Box style={{ height: 425, gap: 36, justifyContent: 'center' }}>
+    <Box style={{ flexDirection: 'row', gap: 18, alignItems: 'center' }}>
+      <Box style={{ width: 300, height: 160, background: '#153F68', borderRadius: 12, padding: 24, gap: 22 }}><Text style={{ fontSize: 28, color: '#FFFFFF', fontWeight: 'bold' }}>第 1 轮</Text><Text style={{ fontSize: 21, color: '#D9EAF0' }}>给出初始预测</Text><Text style={{ fontSize: 18, color: '#9CDEDF' }}>保留尚未解释的误差</Text></Box><Text style={{ fontSize: 28, color: '#128C9E' }}>→</Text>
+      <Box style={{ width: 300, height: 160, background: '#E9F3F8', borderRadius: 12, padding: 24, gap: 22 }}><Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>第 2 轮</Text><Text style={{ fontSize: 21, color: '#41566B' }}>新树修正当前预测</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>沿损失下降方向改进</Text></Box><Text style={{ fontSize: 28, color: '#128C9E' }}>→</Text>
+      <Box style={{ width: 300, height: 160, background: '#CBEAF0', borderRadius: 12, padding: 24, gap: 22 }}><Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>继续迭代</Text><Text style={{ fontSize: 21, color: '#41566B' }}>逐轮叠加预测</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>控制轮数与树复杂度</Text></Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 32, alignItems: 'center' }}><Box style={{ width: 538, gap: 16 }}><Text style={{ fontSize: 25, color: '#153F68', fontWeight: 'bold' }}>随机森林 / 并列建树</Text><Text style={{ fontSize: 20, color: '#41566B' }}>抽样与特征随机，最终汇总预测。</Text></Box><Box style={{ width: 558, gap: 16 }}><Text style={{ fontSize: 25, color: '#128C9E', fontWeight: 'bold' }}>GBDT / 逐轮接力</Text><Text style={{ fontSize: 20, color: '#41566B' }}>后一轮针对当前模型的不足改进。</Text></Box></Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>回归平方误差可用“拟合残差”辅助理解；其他损失要看梯度。</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>09 / 14</Text></Box>
+</Slide>

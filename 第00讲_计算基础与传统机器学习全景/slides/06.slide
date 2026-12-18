@@ -1,0 +1,15 @@
+<Slide notes={`我们来看一种不先学出显式公式的方法：要判断一个新样本，我们找到离它最近的几个已标注样本，让邻居投票；若是预测数值，也可以参考邻居的数值。这里的关键是“近”由距离决定。假如收入按万元计、年龄按年计，一个量纲或数值范围特别大的特征可能主导距离，所以要在训练集拟合尺度变换，再同样变换验证与测试集。k 值太小容易受噪声影响，太大又可能掩盖局部结构。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 监督学习</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>k 近邻：谁离新样本最近？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', gap: 48, alignItems: 'center' }}>
+    <Box style={{ width: 716, height: 366, background: '#E9F3F8', borderRadius: 12, padding: 32, gap: 26 }}>
+      <Text style={{ fontSize: 22, color: '#41566B' }}>二维特征空间 · 邻居投票示意</Text>
+      <Box style={{ height: 240, justifyContent: 'space-around' }}>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-around' }}><Text style={{ fontSize: 34, color: '#153F68' }}>●</Text><Text style={{ fontSize: 34, color: '#153F68' }}>●</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text></Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-around' }}><Text style={{ fontSize: 34, color: '#153F68' }}>●</Text><Text style={{ fontSize: 34, color: '#D57B3F' }}>？</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text></Box>
+        <Box style={{ flexDirection: 'row', justifyContent: 'space-around' }}><Text style={{ fontSize: 34, color: '#153F68' }}>●</Text><Text style={{ fontSize: 34, color: '#153F68' }}>●</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text><Text style={{ fontSize: 34, color: '#128C9E' }}>●</Text></Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 396, gap: 30 }}><Text style={{ fontSize: 30, color: '#153F68', fontWeight: 'bold' }}>距离决定邻居</Text><Text style={{ fontSize: 21, color: '#41566B', lineHeight: 1.5 }}>k 小：更敏感；k 大：更平滑。</Text><Box style={{ background: '#FFFFFF', border: '1px solid #D9E4EC', borderRadius: 10, padding: 22, gap: 14 }}><Text style={{ fontSize: 24, color: '#128C9E', fontWeight: 'bold' }}>先统一特征尺度</Text><Text style={{ fontSize: 19, color: '#41566B' }}>只用训练集拟合标准化规则。</Text></Box></Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>不同量纲会改变“谁最近”。</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>06 / 14</Text></Box>
+</Slide>

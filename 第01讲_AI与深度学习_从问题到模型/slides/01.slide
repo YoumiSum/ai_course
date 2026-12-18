@@ -1,0 +1,21 @@
+<Slide notes={`上节课我们见过线性模型、决策树和随机森林，也讨论过 CPU 与 GPU 各自适合什么计算。面对有明确字段的表格数据，树模型常是值得保留的基线。但一张原始图片只有像素，不会直接告诉我们哪里是边缘、纹理或物体部件。我们现在换一个问题：怎样让模型在学习预测任务的同时，逐层形成对输入有用的表示？神经网络不是取消数据划分和公平比较，而是在这套实验规则下提供另一类模型。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}>
+    <Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 01 / 从问题到模型</Text>
+    <Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>从树模型走向神经网络</Text>
+  </Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 38 }}>
+    <Box style={{ width: 672, height: 362, background: '#E9F3F8', borderRadius: 14, padding: 30, gap: 24, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 22, color: '#153F68', fontWeight: 'bold' }}>同样是分类，输入完全不同</Text>
+      <Box style={{ flexDirection: 'row', gap: 18 }}>
+        <Box style={{ width: 286, background: '#FFFFFF', borderRadius: 8, padding: 20, gap: 14 }}><Text style={{ fontSize: 21, color: '#153F68', fontWeight: 'bold' }}>表格基线</Text><Text style={{ fontSize: 19, color: '#41566B', lineHeight: 1.45 }}>年龄 / 面积 / 次数<br />已有清楚的字段</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>线性、树、森林</Text></Box>
+        <Box style={{ width: 286, background: '#FFFFFF', borderRadius: 8, padding: 20, gap: 14 }}><Text style={{ fontSize: 21, color: '#153F68', fontWeight: 'bold' }}>图像任务</Text><Text style={{ fontSize: 19, color: '#41566B', lineHeight: 1.45 }}>像素 → 局部纹理<br />再到可用表示</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>引出神经网络</Text></Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 450, gap: 23 }}>
+      <Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>模型怎样“自己学特征”？</Text>
+      <Text style={{ fontSize: 21, color: '#41566B', lineHeight: 1.5 }}>计算资源只是条件；真正的问题是如何用数据学习有用表示。</Text>
+      <Text style={{ fontSize: 18, color: '#D57B3F' }}>有 GPU ≠ 必须用神经网络</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>承接第 00 讲：传统模型仍是基线</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>01 / 10</Text></Box>
+</Slide>

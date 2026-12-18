@@ -1,0 +1,16 @@
+<Slide notes={`我们沿用预测学习结果的例子。若目标是分数这样可以连续变化的数，线性回归用特征的加权组合给出一个数值，像给散点拟合一条直线。若目标变成通过还是未通过，就用逻辑回归输出属于某一类的概率，再按阈值给出类别。两者都可以先当作简单、可解释的基线，但逻辑回归虽然名字里有“回归”，主要用于分类，不能拿它当作连续分数预测器。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 监督学习</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>两种线性模型，预测什么不同？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 32 }}>
+    <Box style={{ width: 550, height: 348, background: '#E9F3F8', borderRadius: 12, padding: 32, gap: 24 }}>
+      <Text style={{ fontSize: 30, color: '#153F68', fontWeight: 'bold' }}>线性回归 / 预测数值</Text>
+      <Box style={{ height: 126, justifyContent: 'center', gap: 16 }}><Text style={{ fontSize: 26, color: '#128C9E' }}>学习时长  ↗  预测分数</Text><Box style={{ height: 10, width: 408, background: '#128C9E', borderRadius: 5 }} /><Text style={{ fontSize: 18, color: '#41566B' }}>散点的趋势，用一条直线近似</Text></Box>
+      <Text style={{ fontSize: 22, color: '#41566B' }}>输出：一个连续的预测值</Text>
+    </Box>
+    <Box style={{ width: 578, height: 348, background: '#FFFFFF', border: '1px solid #D9E4EC', borderRadius: 12, padding: 32, gap: 24 }}>
+      <Text style={{ fontSize: 30, color: '#153F68', fontWeight: 'bold' }}>逻辑回归 / 预测类别</Text>
+      <Box style={{ height: 126, justifyContent: 'center', gap: 16 }}><Text style={{ fontSize: 26, color: '#128C9E' }}>未通过   │   决策边界   │   通过</Text><Box style={{ flexDirection: 'row', height: 10, gap: 4 }}><Box style={{ width: 210, background: '#CBEAF0', borderRadius: 4 }} /><Box style={{ width: 210, background: '#153F68', borderRadius: 4 }} /></Box><Text style={{ fontSize: 18, color: '#41566B' }}>概率与阈值共同决定分类结果</Text></Box>
+      <Text style={{ fontSize: 22, color: '#41566B' }}>输出：类别概率 → 类别</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>先问标签是连续数值，还是离散类别。</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>05 / 14</Text></Box>
+</Slide>

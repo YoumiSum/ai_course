@@ -1,0 +1,13 @@
+<Slide notes={`我们已经知道回归和分类都要用到标签，但先别急着看模型分数。我们先把特征和标签一起划为训练、验证、测试三部分，再只用训练集拟合标准化或缺失值填充规则，把同一规则用于其余数据。验证集帮助挑模型和调参，测试集留到最后做一次独立评估。如果先拿全体数据计算均值，或反复看测试集改模型，就把未来信息泄漏进训练流程，成绩会变得不可信。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', fontFamily: 'Microsoft YaHei', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 数据方法</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>先分数据，再谈模型成绩</Text></Box>
+  <Box style={{ height: 425, gap: 32, justifyContent: 'center' }}>
+    <Text style={{ fontSize: 22, color: '#41566B' }}>特征与标签同步划分：每个样本只进入其中一组</Text>
+    <Box style={{ flexDirection: 'row', gap: 24 }}>
+      <Box style={{ width: 530, height: 198, background: '#153F68', borderRadius: 12, padding: 28, gap: 20 }}><Text style={{ fontSize: 30, color: '#FFFFFF', fontWeight: 'bold' }}>训练集 / 学规则</Text><Text style={{ fontSize: 21, color: '#D9EAF0' }}>拟合模型，也仅在这里拟合预处理</Text><Text style={{ fontSize: 19, color: '#9CDEDF' }}>均值、方差、填充值都来自训练集</Text></Box>
+      <Box style={{ width: 286, height: 198, background: '#E9F3F8', borderRadius: 12, padding: 24, gap: 22 }}><Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>验证集</Text><Text style={{ fontSize: 21, color: '#41566B' }}>选模型、调参数</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>不重新拟合预处理</Text></Box>
+      <Box style={{ width: 296, height: 198, background: '#FFFFFF', border: '1px solid #D9E4EC', borderRadius: 12, padding: 24, gap: 22 }}><Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>测试集</Text><Text style={{ fontSize: 21, color: '#41566B' }}>最后独立评估</Text><Text style={{ fontSize: 18, color: '#128C9E' }}>不用于调参</Text></Box>
+    </Box>
+    <Text style={{ fontSize: 21, color: '#D57B3F', fontWeight: 'bold' }}>泄漏警报：先用全体数据做标准化，再划分数据。</Text>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>流程：划分 → 仅用训练集拟合 → 对验证和测试集做变换</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>04 / 14</Text></Box>
+</Slide>

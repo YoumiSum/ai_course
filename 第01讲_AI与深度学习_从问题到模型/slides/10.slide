@@ -1,0 +1,18 @@
+<Slide notes={`最后用一个选择题把课程主线连起来。如果任务是字段明确、样本不大的表格分类，我会先建立线性模型或随机森林等可复查基线，并保持相同划分与指标。如果输入是原始图像，或者可靠基线在足够数据和资源下仍无法满足目标，我会考虑神经网络，并单独评估成本、泛化与错例。这个判断不是一条按模态强制分流的规则。课后请交环境检查结果、数据到参数更新的训练流程图，再写两句说明传统模型基线与神经网络的取舍。下一讲我们从张量形状和自动求导开始。`} style={{ width: 1280, height: 720, padding: 60, background: '#153F68', color: '#FFFFFF', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 21 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#B9E4E6', fontWeight: 'bold' }}>AI COURSE · 01 / 出门题与作业</Text><Text style={{ fontSize: 38, color: '#FFFFFF', fontWeight: 'bold' }}>什么时候保留随机森林基线？</Text></Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 48 }}>
+    <Box style={{ width: 650, gap: 27 }}>
+      <Text style={{ fontSize: 29, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.4 }}>什么时候，才值得试神经网络？</Text>
+      <Box style={{ background: '#E9F3F8', borderRadius: 11, padding: 21, gap: 13 }}><Text style={{ fontSize: 21, color: '#153F68', fontWeight: 'bold' }}>先说证据，再做选型</Text><Text style={{ fontSize: 19, color: '#41566B', lineHeight: 1.45 }}>任务与输入 → 数据量与质量 → 同划分基线 → 资源与错例</Text></Box>
+      <Text style={{ fontSize: 20, color: '#FFFFFF' }}>没有一种模型适合所有问题。</Text>
+    </Box>
+    <Box style={{ width: 462, background: '#FFFFFF', borderRadius: 12, padding: 30, gap: 18 }}>
+      <Text style={{ fontSize: 25, color: '#153F68', fontWeight: 'bold' }}>课后交三样</Text>
+      <Text style={{ fontSize: 20, color: '#41566B' }}>01 · 环境检查结果</Text>
+      <Text style={{ fontSize: 20, color: '#41566B' }}>02 · 自绘训练流程图</Text>
+      <Text style={{ fontSize: 20, color: '#41566B' }}>03 · 两句模型取舍理由</Text>
+      <Text style={{ fontSize: 17, color: '#128C9E' }}>下一讲：张量与自动求导</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#B9E4E6' }}>先有公平基线，后谈更复杂的模型</Text><Text style={{ fontSize: 15, color: '#B9E4E6' }}>10 / 10</Text></Box>
+</Slide>

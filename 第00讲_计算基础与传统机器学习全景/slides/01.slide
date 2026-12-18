@@ -1,0 +1,25 @@
+<Slide notes={`我们从一个最小问题开始：程序写好后，CPU 是怎样真正把它运行起来的？可以把一次指令处理理解为取指、译码、执行，再把结果写回。控制单元安排步骤，运算单元完成计算，寄存器和缓存让常用数据离处理器更近，主存保存更大范围的数据。这个流程只是教学简化图；现代 CPU 也有多核和多种并行机制，并不是只能一次做一件事。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, flexDirection: 'column', gap: 6 }}>
+    <Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 00 / 计算基础</Text>
+    <Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>CPU：程序如何一步步执行？</Text>
+  </Box>
+  <Box style={{ height: 425, flexDirection: 'row', alignItems: 'center', gap: 38 }}>
+    <Box style={{ width: 700, height: 330, background: '#E9F3F8', borderRadius: 14, padding: 30, gap: 22, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 22, color: '#41566B' }}>一个简化的指令周期</Text>
+      <Box style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
+        <Box style={{ width: 135, height: 98, background: '#153F68', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 27, color: '#FFFFFF', fontWeight: 'bold' }}>取指</Text></Box>
+        <Text style={{ fontSize: 27, color: '#128C9E' }}>→</Text>
+        <Box style={{ width: 135, height: 98, background: '#FFFFFF', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 27, color: '#153F68', fontWeight: 'bold' }}>译码</Text></Box>
+        <Text style={{ fontSize: 27, color: '#128C9E' }}>→</Text>
+        <Box style={{ width: 135, height: 98, background: '#128C9E', borderRadius: 8, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 27, color: '#FFFFFF', fontWeight: 'bold' }}>执行</Text></Box>
+      </Box>
+      <Text style={{ fontSize: 21, color: '#41566B' }}>结果写回；下一条指令继续。多核 CPU 也能并行。</Text>
+    </Box>
+    <Box style={{ width: 390, gap: 26 }}>
+      <Text style={{ fontSize: 28, color: '#153F68', fontWeight: 'bold' }}>CPU ≠ 只有一条流水线</Text>
+      <Text style={{ fontSize: 21, color: '#41566B', lineHeight: 1.5 }}>控制单元安排任务；运算单元处理数据；寄存器、缓存和主存共同供给数据。</Text>
+      <Text style={{ fontSize: 18, color: '#128C9E' }}>提问：大量相似计算如何更快完成？</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>从计算机硬件到机器学习</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>01 / 14</Text></Box>
+</Slide>
