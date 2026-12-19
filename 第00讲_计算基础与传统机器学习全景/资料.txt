@@ -1,0 +1,4 @@
+参考文档：https://zhuanlan.zhihu.com/p/23071389812
+cuda官网：https://developer.nvidia.com/cuda-toolkit-archive
+显卡租赁平台：https://www.autodl.com/home
+
