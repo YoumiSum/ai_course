@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 19, color: '#1E4FA8', fontWeight: 'bold' }}>D2L · 第06讲</Text>
+  <Box style={{ width: 1160, flexDirection: 'row', gap: 46, alignItems: 'center', marginTop: 61 }}>
+    <Box style={{ width: 508, gap: 26 }}>
+      <Text style={{ fontSize: 47, fontWeight: 'bold', color: '#1A2230', lineHeight: 1.2 }}>同一个训练任务，<br />优化器怎么走？</Text>
+      <Text style={{ fontSize: 26, color: '#4A5568', lineHeight: 1.4 }}>SGD · 动量 · RMSProp · Adam</Text>
+      <Text style={{ fontSize: 22, color: '#0E3F8C', fontWeight: 'bold' }}>对比更新依据，而不预设“谁最好”。</Text>
+    </Box>
+    <Box style={{ width: 596, gap: 22 }}>
+      <svg width={576} height={345} viewBox='0 0 576 345'>
+        <path d='M48 32 L48 285 L530 285' fill='none' stroke='#4A5568' strokeWidth='2' />
+        <path d='M68 75 C169 323 416 323 518 75' fill='none' stroke='#D6DCE5' strokeWidth='5' />
+        <path d='M120 150 L455 160 L190 218 L375 227 L290 263' fill='none' stroke='#1E4FA8' strokeWidth='4' strokeLinejoin='round' />
+        <path d='M120 150 L185 216 L242 250 L290 263' fill='none' stroke='#3D7BD9' strokeWidth='4' strokeLinejoin='round' />
+        <circle cx='120' cy='150' r='6' fill='#0E3F8C' /><circle cx='290' cy='263' r='7' fill='#0E3F8C' />
+        <text x='52' y='26' fill='#4A5568' fontFamily='Arial' fontSize='18'>L(θ)</text>
+        <text x='527' y='309' fill='#4A5568' fontFamily='Arial' fontSize='18'>θ</text>
+        <path d='M67 325 L100 325' fill='none' stroke='#1E4FA8' strokeWidth='4' />
+        <path d='M280 325 L313 325' fill='none' stroke='#3D7BD9' strokeWidth='4' />
+        <text x='105' y='331' fill='#1E4FA8' fontFamily='Arial' fontSize='17'>SGD</text>
+        <text x='320' y='331' fill='#3D7BD9' fontSize='17'>动量</text>
+      </svg>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>二维损失曲线与路径为概念示意，并非实测表现。</Text>
+    </Box>
+  </Box>
+  <Text style={{ fontSize: 19, color: '#4A5568', marginTop: 48 }}>优化器接收梯度，决定如何更新参数；公平比较还要看验证表现与计算代价。</Text>
+</Slide>

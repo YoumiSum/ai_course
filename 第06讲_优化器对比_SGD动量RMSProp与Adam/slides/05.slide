@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F7F9FC', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1E4FA8' }}>D2L · 第06讲 / 公平比较</Text>
+  <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#1A2230', marginTop: 22 }}>比较优化器，先保证实验公平</Text>
+  <Box style={{ width: 1160, flexDirection: 'row', gap: 56, marginTop: 56 }}>
+    <Box style={{ width: 550, padding: 30, background: '#FFFFFF', gap: 22 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>保持一致</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>同一数据划分、模型与初始参数</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>同一批量大小、数据顺序与训练步数</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>计时时使用同一设备与同一计时范围</Text>
+      <Text style={{ fontSize: 19, color: '#4A5568' }}>随机种子要记录；稳健结论可重复多个种子。</Text>
+    </Box>
+    <Box style={{ width: 550, padding: 30, background: '#E6EFF8', gap: 22 }}>
+      <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0E3F8C' }}>允许各自调学习率</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>给予相同调参预算，而非强行用相同 η</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>同时记录训练与验证曲线</Text>
+      <Text style={{ fontSize: 22, color: '#1A2230' }}>比较同一步数下的验证指标与耗时</Text>
+      <Text style={{ fontSize: 19, color: '#4A5568' }}>记录表：优化器 / 设置 / 曲线 / 指标 / 耗时。</Text>
+    </Box>
+  </Box>
+  <Box style={{ width: 1160, background: '#F0F5FC', padding: 25, marginTop: 53 }}>
+    <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold' }}>结论要附条件：在什么任务和预算下，哪种优化器收敛、验证表现与耗时更合适？</Text>
+  </Box>
+  <Text style={{ fontSize: 18, color: '#4A5568', marginTop: 28 }}>这里给出的是实验设计模板；尚未运行实验，故不填写结果，也不宣称某一种优化器总是最优。</Text>
+</Slide>

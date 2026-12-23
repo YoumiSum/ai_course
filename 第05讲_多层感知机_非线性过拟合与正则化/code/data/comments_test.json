@@ -1,0 +1,1385 @@
+{
+  "description": "B站视频评论情感二分类·测试集（5 种类型 × 正面/负面 各 10 条，严格均衡，无标签噪声）",
+  "split": "test",
+  "seed": 20250506,
+  "label_names": [
+    "负面",
+    "正面"
+  ],
+  "label_key": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "types": [
+    {
+      "key": "clear",
+      "name": "直白评价",
+      "description": "情绪词直接、立场明确，不带明显转折"
+    },
+    {
+      "key": "detailed",
+      "name": "具体长评",
+      "description": "篇幅较长，会谈到讲解、节奏、例子、画面等具体方面"
+    },
+    {
+      "key": "mixed",
+      "name": "辩证评价",
+      "description": "好坏都提，先抑后扬或先扬后抑，整体情感由主要部分决定"
+    },
+    {
+      "key": "sarcasm",
+      "name": "反讽吐槽",
+      "description": "阴阳怪气：表面夸奖实则吐槽，或反向夸张地夸"
+    },
+    {
+      "key": "short",
+      "name": "短评",
+      "description": "十个字以内的一句话评价"
+    }
+  ],
+  "vocab_size": 161,
+  "label_noise_rate": 0.0,
+  "n_samples": 100,
+  "stats": {
+    "by_label": {
+      "negative": 50,
+      "positive": 50
+    },
+    "by_type": {
+      "clear": 20,
+      "detailed": 20,
+      "mixed": 20,
+      "sarcasm": 20,
+      "short": 20
+    },
+    "by_type_label": {
+      "clear": {
+        "negative": 10,
+        "positive": 10
+      },
+      "detailed": {
+        "negative": 10,
+        "positive": 10
+      },
+      "mixed": {
+        "negative": 10,
+        "positive": 10
+      },
+      "sarcasm": {
+        "negative": 10,
+        "positive": 10
+      },
+      "short": {
+        "negative": 10,
+        "positive": 10
+      }
+    },
+    "length": {
+      "min": 2,
+      "mean": 17.03,
+      "max": 35
+    }
+  },
+  "samples": [
+    {
+      "id": "test-0001",
+      "text": "开头有点煎熬，但是后面通俗，干货很多，喜欢。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0002",
+      "text": "思路和细节都处理得很有趣，干货很多，看完感动。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 23
+      }
+    },
+    {
+      "id": "test-0003",
+      "text": "太烂了，看不下去。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 9
+      }
+    },
+    {
+      "id": "test-0004",
+      "text": "说实话本来没抱期待，结果又上头又实用，宝藏很多，厉害，点赞收藏。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 32
+      }
+    },
+    {
+      "id": "test-0005",
+      "text": "虽然概念讲得挺深刻，但整体划水，看不下去，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 25
+      }
+    },
+    {
+      "id": "test-0006",
+      "text": "第一次见把思路讲得这么深刻的up主，支持。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 21
+      }
+    },
+    {
+      "id": "test-0007",
+      "text": "这种良心的up主可不多了，爱了，直接收藏。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 21
+      }
+    },
+    {
+      "id": "test-0008",
+      "text": "标题党",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0009",
+      "text": "讲得好",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0010",
+      "text": "没想到细节能被讲得这么深刻，逻辑清晰，感动，点赞收藏。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0011",
+      "text": "强烈推荐",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 4
+      }
+    },
+    {
+      "id": "test-0012",
+      "text": "标题很吸引人，但内容失望，恰饭太多，看不下去。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 23
+      }
+    },
+    {
+      "id": "test-0013",
+      "text": "开头有点失望，但是后面上头，干货很多，支持。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0014",
+      "text": "前面有点啰嗦，坚持看完发现又精彩又通俗易懂，支持。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 25
+      }
+    },
+    {
+      "id": "test-0015",
+      "text": "浪费时间",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 4
+      }
+    },
+    {
+      "id": "test-0016",
+      "text": "内容好看，up主用心，好评！",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 14
+      }
+    },
+    {
+      "id": "test-0017",
+      "text": "浪费时间",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 4
+      }
+    },
+    {
+      "id": "test-0018",
+      "text": "太水了，服了。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 7
+      }
+    },
+    {
+      "id": "test-0019",
+      "text": "节奏啰嗦，内容无聊，例子少，浪费时间，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 23
+      }
+    },
+    {
+      "id": "test-0020",
+      "text": "无语",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 2
+      }
+    },
+    {
+      "id": "test-0021",
+      "text": "看了这么多期，这期最深刻。细节讲得通俗，希望up主继续更新，果断关注。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 35
+      }
+    },
+    {
+      "id": "test-0022",
+      "text": "真不错",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0023",
+      "text": "不是吧，这种宝藏视频现在才刷到，厉害。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0024",
+      "text": "真不错，看完我连夜取关了。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 13
+      }
+    },
+    {
+      "id": "test-0025",
+      "text": "太厉害了，我听了三遍直接睡着了，无语。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0026",
+      "text": "呵呵",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 2
+      }
+    },
+    {
+      "id": "test-0027",
+      "text": "配乐有点误导，但是逻辑讲得透彻，看完明白了，强烈推荐。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0028",
+      "text": "说这期无聊的出来，我第一个跟你们急，感动，真不错。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 25
+      }
+    },
+    {
+      "id": "test-0029",
+      "text": "配乐有点降智，但是应用讲得深刻，看完支持，强烈推荐。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 26
+      }
+    },
+    {
+      "id": "test-0030",
+      "text": "太差了",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0031",
+      "text": "这期视频真是太精彩了，我连夜取关，呵呵。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0032",
+      "text": "爱了",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 2
+      }
+    },
+    {
+      "id": "test-0033",
+      "text": "配乐实用，就是内容无趣，看不下去，后悔。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0034",
+      "text": "内容有用，up主良心，感谢！",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 14
+      }
+    },
+    {
+      "id": "test-0035",
+      "text": "本来期待很高，结果又离谱又尴尬，无语，感觉被标题党了，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 31
+      }
+    },
+    {
+      "id": "test-0036",
+      "text": "从概念到原理，思路清晰，讲解精彩，满分，已经三连。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 25
+      }
+    },
+    {
+      "id": "test-0037",
+      "text": "作为一个学生党，看完真的划水，看不下去，希望up主别再水时长了。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 32
+      }
+    },
+    {
+      "id": "test-0038",
+      "text": "建议多出点，这样我就能早点取关了。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 17
+      }
+    },
+    {
+      "id": "test-0039",
+      "text": "剪辑挺好看的，不过广告太多，敷衍，呵呵。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0040",
+      "text": "这期视频真是绝了，我直接取关了，呵呵。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0041",
+      "text": "不亏！这期内容通俗，必须催更。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 15
+      }
+    },
+    {
+      "id": "test-0042",
+      "text": "这期视频真的拉胯，服了。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 12
+      }
+    },
+    {
+      "id": "test-0043",
+      "text": "讲得好",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0044",
+      "text": "说实话本来没抱期待，结果又深刻又清晰，宝藏很多，好评，一键三连。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 32
+      }
+    },
+    {
+      "id": "test-0045",
+      "text": "画面一般，但是内容优质，真不错。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 16
+      }
+    },
+    {
+      "id": "test-0046",
+      "text": "太差了",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0047",
+      "text": "真不错，看完我连夜取关了。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 13
+      }
+    },
+    {
+      "id": "test-0048",
+      "text": "看了这么多期，这期最空洞。知识点讲得尴尬，全程划水，呵呵，拉黑。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 32
+      }
+    },
+    {
+      "id": "test-0049",
+      "text": "开头清晰，结果后面又啰嗦又煎熬，服了，取关。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0050",
+      "text": "又详细又实用，厉害，点赞收藏。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 15
+      }
+    },
+    {
+      "id": "test-0051",
+      "text": "开头有点卡顿，但是后面严谨，干货很多，不亏。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0052",
+      "text": "全程划水，配乐也空洞，完全没有重点，看不下去。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 23
+      }
+    },
+    {
+      "id": "test-0053",
+      "text": "全程离谱，看完真的难受。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 12
+      }
+    },
+    {
+      "id": "test-0054",
+      "text": "没想到细节能被讲得这么透彻，逻辑清晰，喜欢，直接收藏。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0055",
+      "text": "别再恰饭了，无语，白看。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 12
+      }
+    },
+    {
+      "id": "test-0056",
+      "text": "讲得好",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0057",
+      "text": "节奏有点无趣，但讲解详细，宝藏很多，真不错。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0058",
+      "text": "讲得太低质了，浪费时间。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 12
+      }
+    },
+    {
+      "id": "test-0059",
+      "text": "标题很吸引人，但内容划水，广告太多，呵呵。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 21
+      }
+    },
+    {
+      "id": "test-0060",
+      "text": "不是吧，这种宝藏视频现在才刷到，好评。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0061",
+      "text": "不是吧，这种宝藏视频现在才刷到，真不错。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0062",
+      "text": "不吹不黑，这期重点讲得通俗，例子精彩，看完感动，满分。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0063",
+      "text": "说这期无聊的出来，我第一个跟你们急，受益匪浅，太棒了。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0064",
+      "text": "听不懂",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0065",
+      "text": "up主辛苦了，下次别做了。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 13
+      }
+    },
+    {
+      "id": "test-0066",
+      "text": "虽然up主有点失望，但清晰又有趣，干货很多，已经三连。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0067",
+      "text": "太水了",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0068",
+      "text": "真不错",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0069",
+      "text": "别再蹭热度了，浪费时间，白看。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 15
+      }
+    },
+    {
+      "id": "test-0070",
+      "text": "从开头到结尾都在划水，内容空洞，无语，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 23
+      }
+    },
+    {
+      "id": "test-0071",
+      "text": "已经拉黑了，没意思。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 10
+      }
+    },
+    {
+      "id": "test-0072",
+      "text": "这期也太丝滑了吧，我手机都看没电了。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 18
+      }
+    },
+    {
+      "id": "test-0073",
+      "text": "说好的干货呢？结果全是广告，空洞，无语。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0074",
+      "text": "从开头到结尾都在念稿，内容空洞，没意思，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 24
+      }
+    },
+    {
+      "id": "test-0075",
+      "text": "又有用又清晰，强烈推荐，点赞收藏。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 17
+      }
+    },
+    {
+      "id": "test-0076",
+      "text": "太棒了，上头，果断关注。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 12
+      }
+    },
+    {
+      "id": "test-0077",
+      "text": "太厉害了，我听了三遍直接睡着了，无语。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0078",
+      "text": "取关了",
+      "label": 0,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "short__negative",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0079",
+      "text": "别再恰饭了，没意思，后悔。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 13
+      }
+    },
+    {
+      "id": "test-0080",
+      "text": "满分！这期内容实用，必须点赞。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 15
+      }
+    },
+    {
+      "id": "test-0081",
+      "text": "讲得这么清晰，我都怀疑up主偷偷补课了。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0082",
+      "text": "全是干货，一句都听不懂，下次别做了。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 18
+      }
+    },
+    {
+      "id": "test-0083",
+      "text": "画面确实上头，但是内容空洞，无语，后悔。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0084",
+      "text": "虽然up主有点尴尬，但精彩又严谨，宝藏很多，点赞收藏。",
+      "label": 1,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "mixed__positive",
+        "length": 27
+      }
+    },
+    {
+      "id": "test-0085",
+      "text": "从原理到应用都讲得很深刻，例子也惊艳，宝藏很多，支持，强烈推荐。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 32
+      }
+    },
+    {
+      "id": "test-0086",
+      "text": "up主太用心了，下次别做了，浪费时间。",
+      "label": 0,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "sarcasm__negative",
+        "length": 19
+      }
+    },
+    {
+      "id": "test-0087",
+      "text": "说这期无聊的出来，我第一个跟你们急，支持，感谢。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 24
+      }
+    },
+    {
+      "id": "test-0088",
+      "text": "这期也太丝滑了吧，我手机都看没电了。",
+      "label": 1,
+      "meta": {
+        "type": "sarcasm",
+        "type_name": "反讽吐槽",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "sarcasm__positive",
+        "length": 18
+      }
+    },
+    {
+      "id": "test-0089",
+      "text": "虽然up主很良心，但是节奏敷衍，内容啰嗦，没意思。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 25
+      }
+    },
+    {
+      "id": "test-0090",
+      "text": "内容精彩，up主良心，感谢！",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 14
+      }
+    },
+    {
+      "id": "test-0091",
+      "text": "节奏低质，内容难受，例子少，没意思，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 22
+      }
+    },
+    {
+      "id": "test-0092",
+      "text": "画面确实详细，但是内容空洞，没意思，划走。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 21
+      }
+    },
+    {
+      "id": "test-0093",
+      "text": "真不错",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 3
+      }
+    },
+    {
+      "id": "test-0094",
+      "text": "不吹不黑，这期真的尴尬，低质，看完没意思，白看。",
+      "label": 0,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "detailed__negative",
+        "length": 24
+      }
+    },
+    {
+      "id": "test-0095",
+      "text": "开头还行，但是越讲越划水，呵呵，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "mixed",
+        "type_name": "辩证评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "mixed__negative",
+        "length": 20
+      }
+    },
+    {
+      "id": "test-0096",
+      "text": "感动，好看，已经三连。",
+      "label": 1,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "clear__positive",
+        "length": 11
+      }
+    },
+    {
+      "id": "test-0097",
+      "text": "不吹不黑，这期思路讲得深刻，例子实用，看完受益匪浅，厉害。",
+      "label": 1,
+      "meta": {
+        "type": "detailed",
+        "type_name": "具体长评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "detailed__positive",
+        "length": 29
+      }
+    },
+    {
+      "id": "test-0098",
+      "text": "满分",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 2
+      }
+    },
+    {
+      "id": "test-0099",
+      "text": "up主根本在恰饭，服了，不推荐。",
+      "label": 0,
+      "meta": {
+        "type": "clear",
+        "type_name": "直白评价",
+        "sentiment": "negative",
+        "sentiment_name": "负面",
+        "stratum": "clear__negative",
+        "length": 16
+      }
+    },
+    {
+      "id": "test-0100",
+      "text": "强烈推荐",
+      "label": 1,
+      "meta": {
+        "type": "short",
+        "type_name": "短评",
+        "sentiment": "positive",
+        "sentiment_name": "正面",
+        "stratum": "short__positive",
+        "length": 4
+      }
+    }
+  ]
+}
