@@ -5,7 +5,7 @@ import torch.nn as nn
 
 
 class YoumiModelV1(nn.Module):
-    def __init__(self, vocab_size, hidden1=512, hidden2=256, n_classes=2, dropout=0.7):     # 实验：dropout=0.1、0.7
+    def __init__(self, vocab_size, hidden1=512, hidden2=256, n_classes=2, dropout=0.0):     # 实验：dropout=0.1、0.7
         super().__init__()
         self.fc1 = nn.Linear(vocab_size, hidden1)
         self.fc2 = nn.Linear(hidden1, hidden2)
