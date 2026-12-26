@@ -1,0 +1,14 @@
+<Slide notes={`广播是按轴进行的形状匹配。看左边的二乘三矩阵，右边的长度三向量可以从最后一维对齐，于是它在计算效果上相当于给每一行都加上一、二、三。结果第一行是十一、二十二、三十三，第二行是四十一、五十二、六十三。这里不需要先手工复制右侧向量，广播描述的是运算规则。并非任意两个形状都能相加，例如二乘三与长度二直接对齐最后一维，会出现三与二不匹配；若希望给每一行分别加一个数，需要把长度二向量改成二乘一。`} style={{ width: 1280, height: 720, padding: 60, background: '#F8FAFC', color: '#19324A', fontFamily: 'Microsoft YaHei', display: 'flex', flexDirection: 'column', gap: 20 }}>
+  <Box style={{ height: 90, gap: 6 }}><Text style={{ fontSize: 16, color: '#128C9E', fontWeight: 'bold' }}>AI COURSE · 01 / 广播规则</Text><Text style={{ fontSize: 38, color: '#153F68', fontWeight: 'bold' }}>形状不同，为什么还能相加？</Text></Box>
+  <Box style={{ height: 425, gap: 28, justifyContent: 'center' }}>
+    <Box style={{ height: 230, flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+      <Box style={{ width: 327, height: 207, background: '#FFFFFF', borderRadius: 10, padding: 22, gap: 14, justifyContent: 'center' }}><Text style={{ fontSize: 23, color: '#153F68', fontWeight: 'bold' }}>A · (2, 3)</Text><Text style={{ fontSize: 26, color: '#41566B' }}>10    20    30<br />40    50    60</Text></Box>
+      <Text style={{ fontSize: 37, color: '#128C9E' }}>+</Text>
+      <Box style={{ width: 245, height: 207, background: '#E9F3F8', borderRadius: 10, padding: 22, gap: 15, justifyContent: 'center' }}><Text style={{ fontSize: 23, color: '#153F68', fontWeight: 'bold' }}>b · (3,)</Text><Text style={{ fontSize: 27, color: '#41566B' }}>1   2   3</Text><Text style={{ fontSize: 17, color: '#128C9E' }}>沿行重复</Text></Box>
+      <Text style={{ fontSize: 37, color: '#128C9E' }}>=</Text>
+      <Box style={{ width: 401, height: 207, background: '#153F68', borderRadius: 10, padding: 23, gap: 14, justifyContent: 'center' }}><Text style={{ fontSize: 23, color: '#FFFFFF', fontWeight: 'bold' }}>结果 · (2, 3)</Text><Text style={{ fontSize: 27, color: '#FFFFFF' }}>11    22    33<br />41    52    63</Text></Box>
+    </Box>
+    <Box style={{ height: 92, background: '#E9F3F8', borderRadius: 9, padding: 22, flexDirection: 'row', alignItems: 'center', gap: 24 }}><Text style={{ width: 338, fontSize: 23, color: '#153F68', fontWeight: 'bold' }}>从末尾维度开始对齐</Text><Text style={{ width: 721, fontSize: 19, color: '#41566B' }}>维度相同，或其中之一为 1；否则不兼容。 (2, 3) + (2,) 不成立。</Text></Box>
+  </Box>
+  <Box style={{ height: 32, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontSize: 15, color: '#6B7F8D' }}>若需按行加不同数，可把 (2,) 改为 (2, 1)</Text><Text style={{ fontSize: 15, color: '#6B7F8D' }}>03 / 10</Text></Box>
+</Slide>

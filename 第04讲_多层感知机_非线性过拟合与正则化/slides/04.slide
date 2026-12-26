@@ -1,0 +1,23 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#F7F9FC', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>D2L · 04 / 正则化之一</Text>
+  <Text style={{ fontSize: 39, color: '#1A2230', fontWeight: 'bold', marginTop: 18 }}>权重衰减：在损失中约束权重大小</Text>
+  <Text style={{ fontSize: 21, color: '#4A5568', marginTop: 22 }}>让模型拟合数据，同时为过大的权重付出代价。</Text>
+  <Box style={{ width: 1160, flexDirection: 'row', gap: 58, marginTop: 42, alignItems: 'center' }}>
+    <Box style={{ width: 595, background: '#FFFFFF', padding: 31, gap: 30 }}>
+      <Text style={{ fontSize: 26, fontWeight: 'bold', color: '#0E3F8C' }}>训练目标 = 数据损失 + L2 惩罚</Text>
+      <Math latex={'L_{\\mathrm{reg}}(W)=L_{\\mathrm{data}}(W)+\\frac{\\lambda}{2}\\sum_j W_j^2'} width={500} color='#0E3F8C' display={true} />
+      <Text style={{ fontSize: 21, color: '#1A2230' }}>λ 控制惩罚强度；λ 越大，对大权重的限制越强。</Text>
+    </Box>
+    <Box style={{ width: 505, gap: 24 }}>
+      <Box style={{ background: '#E6EFF8', padding: 22, gap: 12 }}>
+        <Text style={{ fontSize: 23, color: '#0E3F8C', fontWeight: 'bold' }}>约束太弱</Text>
+        <Text style={{ fontSize: 20, color: '#1A2230' }}>复杂模型可能继续贴合训练集中的细节与噪声。</Text>
+      </Box>
+      <Box style={{ background: '#F0F5FC', padding: 22, gap: 12 }}>
+        <Text style={{ fontSize: 23, color: '#0E3F8C', fontWeight: 'bold' }}>约束太强</Text>
+        <Text style={{ fontSize: 20, color: '#1A2230' }}>表达能力受限，训练集和验证集都可能拟合不足。</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Text style={{ fontSize: 19, color: '#4A5568', marginTop: 41 }}>这里说明的是 L2 惩罚的教学形式；具体优化器中的“权重衰减”实现可有差异。</Text>
+</Slide>

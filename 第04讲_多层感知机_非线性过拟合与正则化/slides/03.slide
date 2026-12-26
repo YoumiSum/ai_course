@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FFFFFF', fontFamily: 'Arial', eaFontFamily: 'Microsoft YaHei' }}>
+  <Text style={{ fontSize: 18, color: '#1E4FA8', fontWeight: 'bold' }}>D2L · 04 / 过拟合</Text>
+  <Text style={{ fontSize: 39, color: '#1A2230', fontWeight: 'bold', marginTop: 18 }}>训练越来越好，验证却可能变差</Text>
+  <Text style={{ fontSize: 21, color: '#4A5568', marginTop: 21 }}>过拟合看的是未见样本上的泛化差距，不能只盯训练损失。</Text>
+  <Box style={{ width: 1160, flexDirection: 'row', gap: 42, marginTop: 32, alignItems: 'flex-start' }}>
+    <Box style={{ width: 640, gap: 10 }}>
+      <svg width={620} height={310} viewBox='0 0 620 310'>
+        <path d='M63 22L63 260L585 260' fill='none' stroke='#4A5568' strokeWidth='2'/>
+        <path d='M75 71C170 157 255 215 570 246' fill='none' stroke='#1E4FA8' strokeWidth='5'/>
+        <path d='M75 53C165 120 255 195 327 212C410 225 490 180 570 112' fill='none' stroke='#3D7BD9' strokeWidth='5'/>
+        <path d='M329 75L329 250' fill='none' stroke='#D6DCE5' strokeWidth='2' strokeDasharray='7 6'/>
+        <circle cx='327' cy='212' r='7' fill='#0E3F8C'/>
+        <text x='8' y='20' fill='#4A5568' fontFamily='Microsoft YaHei' fontSize='18'>损失</text>
+        <text x='494' y='292' fill='#4A5568' fontFamily='Microsoft YaHei' fontSize='18'>训练轮次</text>
+        <text x='366' y='239' fill='#1E4FA8' fontFamily='Microsoft YaHei' fontSize='18'>训练</text>
+        <text x='455' y='110' fill='#3D7BD9' fontFamily='Microsoft YaHei' fontSize='18'>验证</text>
+        <text x='295' y='58' fill='#0E3F8C' fontFamily='Microsoft YaHei' fontSize='17'>验证低点</text>
+      </svg>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>概念示意：并非真实实验曲线，也不保证每次训练都呈同一形状。</Text>
+    </Box>
+    <Box style={{ width: 475, background: '#F0F5FC', padding: 26, gap: 21 }}>
+      <Text style={{ fontSize: 25, color: '#0E3F8C', fontWeight: 'bold' }}>读曲线时抓两件事</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230' }}>训练损失继续下降，说明模型仍在拟合训练集。</Text>
+      <Text style={{ fontSize: 21, color: '#1A2230' }}>验证损失回升，提示对未见样本的表现可能退化。</Text>
+      <Text style={{ fontSize: 18, color: '#4A5568' }}>须固定数据划分与评估流程；验证集不用于反向传播更新参数。</Text>
+    </Box>
+  </Box>
+  <Text style={{ fontSize: 20, color: '#0E3F8C', fontWeight: 'bold', marginTop: 27 }}>下一步：减少不必要的模型复杂度，或加入适当正则化；强度用验证集检验。</Text>
+</Slide>
